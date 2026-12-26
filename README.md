@@ -4,7 +4,7 @@
 ### Soluções & Tecnologia | Professor Universitário & Pesquisador | IA, Dados & Segurança
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/leonardofeliperossini)
-[![Lattes / Pesquisa](https://img.shields.io/badge/Currículo-Lattes-blue?style=for-the-badge&logo=google-scholar&logoColor=white)](https://lattes.cnpq.br/)
+[![Lattes / Pesquisa](https://img.shields.io/badge/Currículo-Lattes-blue?style=for-the-badge&logo=google-scholar&logoColor=white)](http://lattes.cnpq.br/1341320470500239)
 [![Email](https://img.shields.io/badge/Contato-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonardo.spurs@gmail.com)
 
 </div>
