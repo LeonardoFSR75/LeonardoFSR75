@@ -5,7 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/leonardofeliperossini)
 [![Lattes / Pesquisa](https://img.shields.io/badge/Currículo-Lattes-blue?style=for-the-badge&logo=google-scholar&logoColor=white)](https://lattes.cnpq.br/)
-[![Email](https://img.shields.io/badge/Contato-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@dominio.com)
+[![Email](https://img.shields.io/badge/Contato-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonardo.spurs@gmail.com)
 
 </div>
 
